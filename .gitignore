@@ -46,8 +46,10 @@ credentials.json
 token.json
 service_account*.json
 
-# Claude Code internal files
-.claude/
+# Claude Code internal files (local settings ignored; project commands tracked)
+.claude/*
+!.claude/commands
+!.claude/commands/**
 
 # macOS
 .DS_Store
