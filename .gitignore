@@ -1,0 +1,98 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.env
+secrets.yaml
+secrets.yml
+config/secrets/
+
+# API keys / credentials (never commit these)
+*.pem
+*.key
+credentials.json
+token.json
+service_account*.json
+
+# Claude Code internal files
+.claude/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Data & model artifacts (typically too large for Git)
+*.csv
+*.parquet
+*.jsonl
+data/
+datasets/
+models/
+checkpoints/
+*.bin
+*.safetensors
+*.gguf
+*.ggml
+*.pt
+*.pth
+*.onnx
+
+# Pipeline outputs
+intermediate_podcasts/
+podcast_analysis.json
+pipeline.yaml
+
+# Logs
+*.log
+logs/
+wandb/
+mlruns/
+.langfuse/
+
+# Cache
+.cache/
+.huggingface/
+__pycache__/
